@@ -1,0 +1,6 @@
+{
+  "name": "Street Client",
+  "description": "Street Client — Modern Windows Minecraft Launcher featuring smooth animations, Auto-Java runtime updates, Setup.exe installer UI, custom wallpapers, profiles, mods, and Microsoft or Cracked account login.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
